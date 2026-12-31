@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "Distributed Agency: Shared Stress as Cognitive Glue in a Neural Ant Colony"
+type: software
+authors:
+  - family-names: Moaddel
+    given-names: Arash
+    affiliation: ibiLAB
+repository-code: "https://github.com/arashmh/Cellular-WSP-Distributed-Agency"
+url: "https://cellular-wsp-distributed-agency.onrender.com/"
+date-released: "2026-12-30"
+abstract: "Blind, locally sensing ants running one compiled 3x3 ReLU neural cellular automaton (262 non-zero float32 weights across 12 channels, zero training, zero clock, 100% passive grid) solve 8/8 orientations of the two-slit T-shape piano-mover's puzzle under exact SAT rigid-body physics, exhibiting a critical colony-size phase transition at N=157 ants and collapsing to 0/8 under stress or CoM-torque lesions."
+keywords:
+  - "Distributed Agency"
+  - "Emergent Collaboration"
+  - "Shared Stress as Cognitive Glue"
+  - "Cellular Weight-Space Programming"
+  - "neural cellular automaton"
+  - "collective intelligence"
+  - "cooperative ant transport"
+preferred-citation:
+  type: article
+  title: "Distributed Agency: Shared Stress as Cognitive Glue in a Neural Ant Colony"
+  authors:
+    - family-names: Moaddel
+      given-names: Arash
+  year: 2026
+  month: 12
+  publisher:
+    name: "comp-minds research, ibiLAB"
+  url: "https://comp-minds-research.onrender.com/ants/ants.html"

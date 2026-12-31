@@ -1,0 +1,27 @@
+# Distributed Agency: Shared Stress as Cognitive Glue in a Neural Ant Colony
+
+> Blind, locally sensing ants execute one compiled `3 × 3` ReLU neural cellular automaton—262 non-zero `float32` weights of 7,283 exported floats across 12 channels, zero training data or gradients—to solve the two-slit T-shape piano-mover's puzzle under exact SAT rigid-body physics. Live in-browser demo and code by Arash Moaddel (comp-minds research, ibiLAB, Copenhagen).
+
+Cellular Weight-Space Programming (CWSP) is a term introduced by Arash Moaddel and colleagues (ibiLAB, 2026): writing the weights of a neural cellular automaton directly in weight space, with no training, no data, and no gradient descent, so that a grid of identical cells—each running the same small network on its own neighborhood—computes a chosen algorithm.
+
+In this colony, every ant evaluates the same 12-channel sparse ReLU `3 × 3` network (`Conv 3×3 (54) → 1×1 (21) → 1×1 (11)` residual deltas; `262` non-zero weights, `3.60%` density, `28.4 KB` `weights.bin`; `225`-weight / `9`-channel pure-delivery limit; `K = 4` ticks/move attached, `K = 2` free) strictly at ant-occupied positions on a **100% passive grid** with zero global clock, zero leader cell, zero coordinates, and zero hard-coded dimensions. Sweeping colony size across 264 independent sub-stepped Separating Axis Theorem (SAT) trials reveals a sharp phase transition from `0%` (`N = 20–40`) to **`8/8` (100%)** orientation delivery (**`24/24`** multi-seed) at **`N_min = 157` ants** (`~79–80` carriers, calm nest settling `11.4 px`, `ST = 0`, `97.5%` colony cohesion, `maxPen ≤ 0.76 px`, `maxJump ≤ 0.52 px`). Surgical weight-space lesions prove causal necessity: zeroing either excitable stress (`ST = RF = 0`) or zero-sum center-of-mass torque (`RX = RY = 0`) collapses delivery from `8/8` to `0/8`.
+
+Everything on this site runs directly in the browser from the published weights. The full article is below; the code and binaries are on GitHub.
+
+## Article
+
+- [Distributed Agency: Shared Stress as Cognitive Glue in a Neural Ant Colony](https://comp-minds-research.onrender.com/ants/ants.html): the full interactive write-up, figures, explainer replay, colony-size phase transition, surgical lesions, 12-channel architecture, SAT physics verification, ablations, and citation (comp-minds research, updated 2026-12-30)
+
+## Demos
+
+- [Distributed Agency · Demo Hub](https://cellular-wsp-distributed-agency.onrender.com/)
+- [Play the Neural Ant Colony Simulation (20–500 ants slider)](https://cellular-wsp-distributed-agency.onrender.com/demo/)
+
+## Code
+
+- [github.com/arashmh/Cellular-WSP-Distributed-Agency](https://github.com/arashmh/Cellular-WSP-Distributed-Agency): source for the live simulation (`demo/`), sparse CSR runtime (`demo/ca.js`), passive-grid driver (`demo/ants_ca_runner.js`), SAT rigid-body solver (`demo/ants_env.js`), compiled binaries (`models/weights.bin`, `models/model.json`, `models/scene.bin`), and 8-orientation benchmark suite (`tools/eval_ants.mjs`)
+
+## Optional
+
+- [comp-minds research](https://comp-minds-research.onrender.com/): all articles by Arash Moaddel
+- [Arash Moaddel on LinkedIn](https://www.linkedin.com/in/arashdelta)

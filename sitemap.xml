@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://cellular-wsp-distributed-agency.onrender.com/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <image:image>
+      <image:loc>https://cellular-wsp-distributed-agency.onrender.com/assets/ants-distributed-agency-card.gif</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cellular-wsp-distributed-agency.onrender.com/demo/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <image:image>
+      <image:loc>https://cellular-wsp-distributed-agency.onrender.com/assets/fig1_concept.png</image:loc>
+    </image:image>
+  </url>
+</urlset>
